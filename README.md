@@ -33,6 +33,15 @@ AI-Voice-Assistant-Jarvis/
 └── README.md 
 
 ---
+---
+
+## 🔮 Future Improvements
+
+- 🤖 Integrate AI models like Groq or Gemini for smarter conversations.
+- 🎵 Support Spotify and YouTube Music voice controls.
+- 🌦 Add weather and calendar integration.
+- 💻 Improve the voice recognition accuracy.
+- 📱 Build a desktop GUI for a better user experience.
 
 ## ▶ How to Run This Project
 1.Clone the repository:
